@@ -12,3 +12,6 @@ Shape of the redux states within the project
 
 # [Api Documentaion](https://github.com/QuantitativeSneezing/Airdnd/wiki/API-Docs)
 documentation for API
+
+# [Database schema](Database-Schema)
+contains DB schema
