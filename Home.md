@@ -2,4 +2,11 @@
 
 Airdnd is a fantasy themed Airbnb clone
 
-For more information, please consult the [features list](features-list) and [redux state shape](Redux-State-Shape)
+For more information, please consult the following:
+
+# [features list](features-list) 
+List of all features
+
+# [redux state shape](Redux-State-Shape)
+Shape of the redux states within the project
+
