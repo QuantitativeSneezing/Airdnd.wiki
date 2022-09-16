@@ -7,6 +7,10 @@ singleSpot: {
       ownerData,
     },
   },
+
+
+
+
   // This slice of state can be used for a single spot component of some sort.
   spotReviews: {
     [reviewId]: {
@@ -20,6 +24,9 @@ singleSpot: {
   },
   // While this slice of state can be used for a component showing all of the user's own reviews.
   // Note the difference between the two data structures and make changes according to your API Docs.
+
+
+
   userReviews: {
     [reviewId]: {
       reviewData,
@@ -39,6 +46,9 @@ singleSpot: {
     },
     optionalOrderedList: [],
   },
+
+
+
   userBookings: {
     [bookingId]: {
       bookingData,
