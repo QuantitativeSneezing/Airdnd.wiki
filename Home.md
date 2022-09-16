@@ -10,7 +10,7 @@ List of all features
 # [redux state shape](Redux-State-Shape)
 Shape of the redux states within the project
 
-# [Api Documentaion](https://github.com/QuantitativeSneezing/Airdnd/wiki/API-Docs)
+# [Api Documentaion](API-Docs)
 documentation for API
 
 # [Database schema](Database-Schema)
