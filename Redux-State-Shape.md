@@ -1,5 +1,5 @@
 States for Airdnd in redux:  
-
+```
 singleSpot: {
     spotData,
     SpotImages: [imagesData],
@@ -59,3 +59,4 @@ singleSpot: {
     optionalOrderedList: [],
   },
 };
+```
