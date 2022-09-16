@@ -8,7 +8,7 @@ Allows users to view, book, create, edit and delete spots as appropriate
 # **Bookings**
 Allows users to view, book, create, edit and delete bookings as appropriate
 
-# ** Reviews**
+#  **Reviews**
 Allows users to view, book, create, edit and delete reviews as appropriate
 # **Spots search**
 Allows users to find spots based on various filters
