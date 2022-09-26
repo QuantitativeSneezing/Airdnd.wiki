@@ -24,9 +24,10 @@ state: string
   // This slice of state can be used for a single spot component of some sort.
   spotReviews: {
     [reviewId]: {
-      reviewData,
+      review : String,
+      Stars : int
       User: {
-        userData,
+        id, username, firstName,lastName
       },
       ReviewImages: [imagesData],
     },
@@ -38,33 +39,17 @@ state: string
 
 
   userReviews: {
-    [reviewId]: {
-      reviewData,
-      User: {
-        userData,
-      },
-      Spot: {
-        spotData,
-      },
-      ReviewImages: [imagesData],
-    },
-  },
-  // HINT: This may have different response structures based on a certain criteria. (Check your API Docs!)
+ NOT CURRENTLY IMPLEMENTED
+}
+(Check your API Docs!)
   spotBookings: {
-    [bookingId]: {
-      bookingData,
-    },
-    optionalOrderedList: [],
+NOT CURRENTLY IMPLEMENTED
   },
 
 
 
   userBookings: {
-    [bookingId]: {
-      bookingData,
-      Spot: {
-        spotData,
-      },
+NOT CURRENTLY IMPLMENTED
     },
     optionalOrderedList: [],
   },
