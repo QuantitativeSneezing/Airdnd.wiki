@@ -1,11 +1,21 @@
 States for Airdnd in redux:  
 ```
 singleSpot: {
-    spotData,
-    SpotImages: [imagesData],
-    Owner: {
-      ownerData,
-    },
+  SpotImages: [{…}],
+address: string,
+average: float,
+city: string ,
+country: string,
+createdAt: dateTime,
+description: String,
+id: int,
+lat: float,
+lng: float,
+name: string,
+ownerId: int,
+price: int,
+reviews: {reviews: Array}
+state: string
   },
 
 
